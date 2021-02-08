@@ -1,1 +1,1 @@
-Welcome to the SilaLi wiki!
+[视频相关](https://github.com/silaLi/SilaLi/wiki/%E8%A7%86%E9%A2%91%E5%A4%84%E7%90%86%E7%9B%B8%E5%85%B3%E5%BA%93)
